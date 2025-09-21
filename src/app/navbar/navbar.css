@@ -1,0 +1,26 @@
+
+.custom-navbar {
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  padding: 0.8rem 1.5rem;
+}
+
+
+.nav-link {
+  color: #e0e0e0 !important;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+  margin: 0 5px;
+}
+
+
+.nav-link:hover {
+  color: #fff !important;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Active link */
+.active-link {
+  color: #fff !important;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+}

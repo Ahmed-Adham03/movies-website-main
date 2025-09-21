@@ -1,0 +1,19 @@
+<div class="container mt-4">
+  <h2 class="text-light mb-4">🎬 Popular Movies</h2>
+
+  <!-- Row 1 -->
+  <div class="scroll-right">
+    <div *ngFor="let movie of moviesRow1" class="movie-card">
+      <img [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path" [alt]="movie.title">
+      <p class="movie-title">{{ movie.title }}</p>
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="scroll-left mt-4">
+    <div *ngFor="let movie of moviesRow2" class="movie-card">
+      <img [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path" [alt]="movie.title">
+      <p class="movie-title">{{ movie.title }}</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,63 @@
+.container {
+  overflow: hidden;
+}
+
+/* Movie card */
+.movie-card {
+  min-width: 180px;
+  margin-right: 15px;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 180px;
+  height: 270px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+.movie-title {
+  color: #fff;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Animations */
+.scroll-right,
+.scroll-left {
+  display: flex;
+  white-space: nowrap;
+}
+
+.scroll-right {
+  animation: scroll-right 40s linear infinite;
+}
+
+.scroll-left {
+  animation: scroll-left 40s linear infinite;
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}

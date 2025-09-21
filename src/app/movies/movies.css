@@ -1,0 +1,30 @@
+/* 🔥 Category Pills */
+.category-selector {
+  background: #000000;
+  color: #f4ecec;
+}
+
+.category-pill {
+  background: #f5f5f5;
+  border: 2px solid #ddd;
+  color: #0e0d0d;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.category-pill:hover {
+  background: #e6e6e6;
+  border-color: #007bff;
+  transform: translateY(-2px);
+}
+
+.category-pill.active {
+  background: #007bff;
+  border-color: #007bff;
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+}
